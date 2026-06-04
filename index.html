@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primary Seven — Nsangi Primary School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- STICKY NAVBAR -->
+  <nav class="sticky-nav" id="stickyNav">
+    <div class="sticky-nav-inner">
+      <a href="#top" class="sticky-logo">
+        <div class="sticky-badge-icon">P7</div>
+        <div class="sticky-brand">
+          <span class="sticky-school">Nsangi Primary School</span>
+          <span class="sticky-class">Primary Seven</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="sticky-links" id="stickyLinks">
+        <a href="#timetable" class="snav-link">Timetable</a>
+        <a href="#subjects" class="snav-link">Subjects</a>
+        <a href="#homework" class="snav-link">Homework</a>
+        <a href="#gallery" class="snav-link">Gallery</a>
+        <a href="#teachers" class="snav-link">Teachers</a>
+        <a href="#students" class="snav-link">Students</a>
+        <a href="#news" class="snav-link">News</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / HEADER -->
+  <header class="site-header" id="top">
+    <div class="header-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="header-inner">
+      <div class="school-badge">
+        <div class="badge-icon">P7</div>
+        <div class="badge-text">
+          <span class="school-name">Nsangi Primary School</span>
+          <span class="class-name">Primary Seven Class</span>
+        </div>
+      </div>
+      <p class="header-motto">"Learning Today, Leading Tomorrow"</p>
+    </div>
+  </header>
+
+  <!-- JUMBOTRON: CLASS PHOTO -->
+  <section class="jumbotron-section" id="classphoto">
+    <div class="jumbotron-inner">
+      <div class="jumbotron-photo-frame">
+        <div class="jumbotron-photo-placeholder">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" width="72" height="72">
+            <rect x="8" y="18" width="64" height="46" rx="5" stroke="currentColor" stroke-width="3" fill="none"/>
+            <circle cx="40" cy="38" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+            <polyline points="8,54 28,36 46,50 58,38 72,54" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+            <circle cx="22" cy="28" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+          <p class="jumbotron-placeholder-text">Class Photo</p>
+          <p class="jumbotron-placeholder-sub">Upload your P.7 class photo here</p>
+          <label for="classPhotoUpload" class="jumbotron-upload-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Upload Class Photo
+          </label>
+          <input type="file" id="classPhotoUpload" accept="image/*" style="display:none" onchange="setClassPhoto(event)" />
+        </div>
+        <img id="classPhotoImg" src="" alt="P.7 Class Photo — Nsangi Primary School" style="display:none" />
+      </div>
+      <div class="jumbotron-caption">
+        <div class="jumbotron-year-badge">2025</div>
+        <h2 class="jumbotron-title">Primary Seven — Class of 2025</h2>
+        <p class="jumbotron-desc">Nsangi Primary School &nbsp;·&nbsp; Wakiso District, Uganda</p>
+        <p class="jumbotron-motto">"Together We Rise, Together We Shine"</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="site-main">
+
+    <!-- SECTION: TIMETABLE -->
+    <section id="timetable" class="section">
+      <div class="section-header">
+        <div class="section-icon timetable-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Class Timetable</h2>
+          <p class="section-sub">Weekly schedule for Primary Seven</p>
+        </div>
+      </div>
+
+      <div class="timetable-wrapper">
+        <table class="timetable">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-cell">7:30 – 8:10</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell english">English</td>
+            </tr>
+            <tr>
+              <td class="time-cell">8:10 – 8:50</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell sst">Social Studies</td>
+            </tr>
+            <tr>
+              <td class="time-cell">8:50 – 9:30</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell math">Mathematics</td>
+            </tr>
+            <tr class="break-row">
+              <td class="time-cell">9:30 – 10:00</td>
+              <td colspan="5" class="break-cell">☕ Morning Break</td>
+            </tr>
+            <tr>
+              <td class="time-cell">10:00 – 10:40</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell science">Science</td>
+            </tr>
+            <tr>
+              <td class="time-cell">10:40 – 11:20</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell english">English</td>
+            </tr>
+            <tr>
+              <td class="time-cell">11:20 – 12:00</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell english">English Comp.</td>
+            </tr>
+            <tr class="break-row">
+              <td class="time-cell">12:00 – 1:00</td>
+              <td colspan="5" class="break-cell">🍽️ Lunch Break</td>
+            </tr>
+            <tr>
+              <td class="time-cell">1:00 – 1:40</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell english">English</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell free">Class Review</td>
+            </tr>
+            <tr>
+              <td class="time-cell">1:40 – 2:20</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell math">Mathematics</td>
+              <td class="subject-cell sst">Social Studies</td>
+              <td class="subject-cell science">Science</td>
+              <td class="subject-cell free">Co-curricular</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="timetable-legend">
+        <span class="legend-item math">Mathematics</span>
+        <span class="legend-item english">English</span>
+        <span class="legend-item science">Science</span>
+        <span class="legend-item sst">Social Studies</span>
+      </div>
+    </section>
+
+    <!-- SECTION: SUBJECTS -->
+    <section id="subjects" class="section section-alt">
+      <div class="section-header">
+        <div class="section-icon subjects-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Subjects & Notes</h2>
+          <p class="section-sub">Key topics and learning materials for P.L.E.</p>
+        </div>
+      </div>
+
+      <div class="subjects-grid">
+
+        <!-- Mathematics -->
+        <div class="subject-card math-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--math-bg);color:var(--math-fg);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+            <div>
+              <h3 class="card-title">Mathematics</h3>
+              <span class="card-teacher-tag">Tr. Aguria</span>
+            </div>
+          </div>
+          <ul class="card-topics">
+            <li>Fractions, Decimals &amp; Percentages</li>
+            <li>Algebra &amp; Simple Equations</li>
+            <li>Geometry &amp; Mensuration</li>
+            <li>Statistics &amp; Probability</li>
+            <li>Sets &amp; Number Patterns</li>
+          </ul>
+          <div class="card-tip">
+            <span class="tip-label">📌 Tip</span> Practice past PLE papers daily — speed and accuracy matter!
+          </div>
+        </div>
+
+        <!-- English -->
+        <div class="subject-card english-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--english-bg);color:var(--english-fg);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <div>
+              <h3 class="card-title">English</h3>
+              <span class="card-teacher-tag">Tr. Wilson</span>
+            </div>
+          </div>
+          <ul class="card-topics">
+            <li>Comprehension &amp; Summary Writing</li>
+            <li>Grammar &amp; Punctuation</li>
+            <li>Composition &amp; Letter Writing</li>
+            <li>Vocabulary &amp; Idioms</li>
+            <li>Poetry &amp; Literature</li>
+          </ul>
+          <div class="card-tip">
+            <span class="tip-label">📌 Tip</span> Read newspapers and books to boost your vocabulary every day.
+          </div>
+        </div>
+
+        <!-- Science -->
+        <div class="subject-card science-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--science-bg);color:var(--science-fg);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+            </div>
+            <div>
+              <h3 class="card-title">Science</h3>
+              <span class="card-teacher-tag">Tr. Haruna</span>
+            </div>
+          </div>
+          <ul class="card-topics">
+            <li>Living Things &amp; Their Environment</li>
+            <li>Human Body &amp; Health</li>
+            <li>Matter &amp; Energy</li>
+            <li>Weather &amp; Climate</li>
+            <li>Agriculture &amp; Food Production</li>
+          </ul>
+          <div class="card-tip">
+            <span class="tip-label">📌 Tip</span> Draw and label diagrams — examiners love neat, clear illustrations!
+          </div>
+        </div>
+
+        <!-- Social Studies -->
+        <div class="subject-card sst-card">
+          <div class="card-header">
+            <div class="card-icon" style="background:var(--sst-bg);color:var(--sst-fg);">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <h3 class="card-title">Social Studies</h3>
+              <span class="card-teacher-tag">Tr. Wilson &amp; Tr. Jesse Paul</span>
+            </div>
+          </div>
+          <ul class="card-topics">
+            <li>Uganda: History &amp; Geography</li>
+            <li>East African Community</li>
+            <li>Government &amp; Citizenship</li>
+            <li>Natural Resources &amp; Environment</li>
+            <li>Map Reading &amp; Interpretation</li>
+          </ul>
+          <div class="card-tip">
+            <span class="tip-label">📌 Tip</span> Study the map of Uganda thoroughly — know all districts and features!
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: HOMEWORK -->
+    <section id="homework" class="section">
+      <div class="section-header">
+        <div class="section-icon homework-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Homework Tracker</h2>
+          <p class="section-sub">Keep track of assignments and due dates</p>
+        </div>
+      </div>
+
+      <div class="homework-list" id="homeworkList">
+        <div class="homework-item pending">
+          <div class="hw-status-dot pending"></div>
+          <div class="hw-content">
+            <div class="hw-header">
+              <span class="hw-subject math-tag">Mathematics</span>
+              <span class="hw-due">Due: Monday</span>
+            </div>
+            <p class="hw-title">Exercise 14 — Fractions and Decimals (pg. 87)</p>
+            <p class="hw-desc">Complete all questions in Exercise 14. Show all working clearly.</p>
+          </div>
+          <button class="hw-check-btn" onclick="toggleDone(this)" title="Mark as done">✓</button>
+        </div>
+        <div class="homework-item pending">
+          <div class="hw-status-dot pending"></div>
+          <div class="hw-content">
+            <div class="hw-header">
+              <span class="hw-subject english-tag">English</span>
+              <span class="hw-due">Due: Wednesday</span>
+            </div>
+            <p class="hw-title">Essay: "My Ambition in Life" (300 words)</p>
+            <p class="hw-desc">Write a well-structured essay. Include an introduction, body and conclusion.</p>
+          </div>
+          <button class="hw-check-btn" onclick="toggleDone(this)" title="Mark as done">✓</button>
+        </div>
+        <div class="homework-item done">
+          <div class="hw-status-dot done"></div>
+          <div class="hw-content">
+            <div class="hw-header">
+              <span class="hw-subject science-tag">Science</span>
+              <span class="hw-due">Due: Friday</span>
+            </div>
+            <p class="hw-title">Draw and label the human digestive system</p>
+          </div>
+          <button class="hw-check-btn" onclick="toggleDone(this)" title="Mark as pending">✓</button>
+        </div>
+      </div>
+
+      <div class="add-homework-form">
+        <h3 class="form-title">Add New Assignment</h3>
+        <div class="form-row">
+          <select id="hwSubject" class="form-input">
+            <option value="">Subject</option>
+            <option value="math-tag">Mathematics</option>
+            <option value="english-tag">English</option>
+            <option value="science-tag">Science</option>
+            <option value="sst-tag">Social Studies</option>
+          </select>
+          <input type="text" id="hwDue" class="form-input" placeholder="Due date" />
+        </div>
+        <input type="text" id="hwTitle" class="form-input full-width" placeholder="Assignment title" />
+        <textarea id="hwDesc" class="form-textarea" placeholder="Description (optional)…"></textarea>
+        <button class="add-btn" onclick="addHomework()">+ Add Assignment</button>
+      </div>
+    </section>
+
+    <!-- SECTION: GALLERY -->
+    <section id="gallery" class="section section-alt">
+      <div class="section-header">
+        <div class="section-icon gallery-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Class Gallery</h2>
+          <p class="section-sub">Memorable moments from Primary Seven</p>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" style="--hue:140deg;--sat:55%;--light:32%;">
+          <div class="gallery-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Science Fair</span>
+          </div>
+        </div>
+        <div class="gallery-item" style="--hue:200deg;--sat:60%;--light:36%;">
+          <div class="gallery-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Sports Day</span>
+          </div>
+        </div>
+        <div class="gallery-item" style="--hue:40deg;--sat:65%;--light:38%;">
+          <div class="gallery-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Graduation Ceremony</span>
+          </div>
+        </div>
+        <div class="gallery-item" style="--hue:280deg;--sat:55%;--light:42%;">
+          <div class="gallery-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Maths Competition</span>
+          </div>
+        </div>
+        <div class="gallery-item" style="--hue:0deg;--sat:60%;--light:40%;">
+          <div class="gallery-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="40" height="40"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span>Tree Planting Day</span>
+          </div>
+        </div>
+        <div class="gallery-item upload-tile">
+          <label for="photoUpload" class="upload-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="36" height="36"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <span>Add Photo</span>
+          </label>
+          <input type="file" id="photoUpload" accept="image/*" style="display:none" onchange="addPhoto(event)" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: TEACHERS -->
+    <section id="teachers" class="section">
+      <div class="section-header">
+        <div class="section-icon teacher-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Meet the Teachers</h2>
+          <p class="section-sub">The dedicated educators of Primary Seven</p>
+        </div>
+      </div>
+
+      <div class="people-grid">
+
+        <!-- Tr. Wilson -->
+        <div class="person-card teacher-card-new">
+          <div class="person-photo-wrap">
+            <div class="person-avatar" style="--avatar-hue:140deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <div class="classteacher-badge">Class Teacher</div>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Tr. Wilson</h3>
+            <p class="person-role">Class Teacher &amp; Social Studies</p>
+            <div class="person-tags">
+              <span class="ptag sst">Social Studies</span>
+              <span class="ptag english">English</span>
+            </div>
+            <p class="person-bio">Tr. Wilson leads the P.7 class with dedication and passion. He guides pupils through Uganda's history, geography, and prepares them thoroughly for the PLE.</p>
+          </div>
+        </div>
+
+        <!-- Tr. Aguria -->
+        <div class="person-card teacher-card-new">
+          <div class="person-photo-wrap">
+            <div class="person-avatar" style="--avatar-hue:220deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Tr. Aguria</h3>
+            <p class="person-role">Mathematics Teacher</p>
+            <div class="person-tags">
+              <span class="ptag math">Mathematics</span>
+            </div>
+            <p class="person-bio">Tr. Aguria makes numbers fun and accessible! With creative problem-solving techniques, pupils build confidence and master Mathematics step by step.</p>
+          </div>
+        </div>
+
+        <!-- Tr. Jesse Paul -->
+        <div class="person-card teacher-card-new">
+          <div class="person-photo-wrap">
+            <div class="person-avatar" style="--avatar-hue:30deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Tr. Jesse Paul</h3>
+            <p class="person-role">Social Studies Teacher</p>
+            <div class="person-tags">
+              <span class="ptag sst">Social Studies</span>
+            </div>
+            <p class="person-bio">Tr. Jesse Paul brings Social Studies to life with engaging stories about Uganda and East Africa. He inspires pupils to be proud, knowledgeable citizens.</p>
+          </div>
+        </div>
+
+        <!-- Tr. Haruna -->
+        <div class="person-card teacher-card-new">
+          <div class="person-photo-wrap">
+            <div class="person-avatar" style="--avatar-hue:170deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Tr. Haruna</h3>
+            <p class="person-role">Science Teacher</p>
+            <div class="person-tags">
+              <span class="ptag science">Science</span>
+            </div>
+            <p class="person-bio">Tr. Haruna ignites curiosity in the science lab and classroom. He conducts exciting experiments that help pupils understand how the world works.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="class-rules">
+        <h3 class="rules-title">Class Rules</h3>
+        <div class="rules-grid">
+          <div class="rule-item">
+            <div class="rule-num">01</div>
+            <p>Always come to school in full, clean uniform</p>
+          </div>
+          <div class="rule-item">
+            <div class="rule-num">02</div>
+            <p>Complete and submit all homework on time</p>
+          </div>
+          <div class="rule-item">
+            <div class="rule-num">03</div>
+            <p>Listen attentively and participate in class</p>
+          </div>
+          <div class="rule-item">
+            <div class="rule-num">04</div>
+            <p>Respect your teacher and fellow classmates</p>
+          </div>
+          <div class="rule-item">
+            <div class="rule-num">05</div>
+            <p>Keep the classroom clean and tidy at all times</p>
+          </div>
+          <div class="rule-item">
+            <div class="rule-num">06</div>
+            <p>Study hard and give your best effort every day</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: STUDENTS -->
+    <section id="students" class="section section-alt">
+      <div class="section-header">
+        <div class="section-icon students-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">Meet the Students</h2>
+          <p class="section-sub">The bright stars of Primary Seven, Class of 2025</p>
+        </div>
+      </div>
+
+      <div class="people-grid students-grid" id="studentsList">
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:160deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Aisha Nakato</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>13</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Reading</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Poetry</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Mercy</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:210deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Brian Ssemwanga</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>14</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Football</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Goal Scoring</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>David</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:40deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Mercy Nabirye</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>13</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Drawing</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Painting</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Aisha</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:280deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">David Mukasa</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>14</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Chess</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Mathematics</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Brian</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:0deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Fatuma Namugga</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>13</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Singing</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Music &amp; Dance</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Grace</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:180deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Grace Atim</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>13</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Cooking</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Public Speaking</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Fatuma</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:90deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Ivan Ochieng</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>14</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Basketball</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Athletics</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Moses</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:330deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Josephine Nakimera</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>13</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Gardening</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Science Projects</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Diana</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:55deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Moses Kasule</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>14</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Drawing Maps</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Geography</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Ivan</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:250deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Diana Achola</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>13</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Reading Novels</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Creative Writing</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Josephine</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:15deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Samuel Onyango</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>14</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Debating</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Leadership</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Patrick</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="person-card student-card">
+          <div class="person-photo-wrap">
+            <div class="person-avatar student-avatar" style="--avatar-hue:195deg;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <label class="student-photo-upload-btn" title="Upload photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="13" height="13"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <input type="file" accept="image/*" style="display:none" onchange="setStudentPhoto(this)">
+            </label>
+          </div>
+          <div class="person-info">
+            <h3 class="person-name">Patrick Tumusiime</h3>
+            <div class="student-meta">
+              <span class="smeta-item">🎂 Age: <strong>14</strong></span>
+              <span class="smeta-item">🎯 Hobby: <strong>Cycling</strong></span>
+              <span class="smeta-item">⭐ Talent: <strong>Drumming</strong></span>
+              <span class="smeta-item">👫 Best Friend: <strong>Samuel</strong></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: NEWS -->
+    <section id="news" class="section">
+      <div class="section-header">
+        <div class="section-icon news-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 0 2-2H4a2 2 0 0 0-2 2v0a2 2 0 0 0 2 2z"/><line x1="10" y1="7" x2="20" y2="7"/><line x1="10" y1="11" x2="20" y2="11"/><line x1="10" y1="15" x2="20" y2="15"/></svg>
+        </div>
+        <div>
+          <h2 class="section-title">School News &amp; Announcements</h2>
+          <p class="section-sub">Important updates for Primary Seven</p>
+        </div>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-card urgent">
+          <div class="news-badge urgent-badge">Urgent</div>
+          <div class="news-date">June 2025</div>
+          <h3 class="news-title">PLE Mock Examinations — Term 2</h3>
+          <p class="news-body">All Primary Seven pupils are reminded that Mock Examinations will begin in the third week of this term. Please ensure you have revised all topics covered so far. Report cards will be distributed after marking.</p>
+        </article>
+        <article class="news-card">
+          <div class="news-badge info-badge">Academic</div>
+          <div class="news-date">May 2025</div>
+          <h3 class="news-title">PLE Registration Reminder</h3>
+          <p class="news-body">Parents are reminded to confirm that their children have been registered for the 2025 PLE examinations. Any pupil not yet registered should report to the headteacher's office immediately with the required documents.</p>
+        </article>
+        <article class="news-card">
+          <div class="news-badge event-badge">Event</div>
+          <div class="news-date">April 2025</div>
+          <h3 class="news-title">Annual Sports Day — P.7 Team Results</h3>
+          <p class="news-body">Congratulations to Primary Seven for an outstanding performance at this year's Sports Day! Our class came 2nd overall in the relay race and 1st in the quiz competition. Keep up the great spirit!</p>
+        </article>
+        <article class="news-card">
+          <div class="news-badge general-badge">General</div>
+          <div class="news-date">March 2025</div>
+          <h3 class="news-title">Parents' Meeting — Term 2 Schedule</h3>
+          <p class="news-body">Parents and guardians are invited to the Term 2 Parents' Meeting to discuss academic progress and PLE preparations. Refreshments will be provided. Please bring your child's report card from Term 1.</p>
+        </article>
+      </div>
+
+      <div class="add-news-form">
+        <h3 class="form-title">Post New Announcement</h3>
+        <div class="form-row">
+          <select id="newsType" class="form-input">
+            <option value="info-badge">Academic</option>
+            <option value="urgent-badge">Urgent</option>
+            <option value="event-badge">Event</option>
+            <option value="general-badge">General</option>
+          </select>
+          <input type="text" id="newsDate" class="form-input" placeholder="Month &amp; Year" />
+        </div>
+        <input type="text" id="newsTitle" class="form-input full-width" placeholder="Announcement title" />
+        <textarea id="newsBody" class="form-textarea" placeholder="Announcement details…"></textarea>
+        <button class="add-btn" onclick="addNews()">+ Post Announcement</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">P7</div>
+      <div class="footer-text">
+        <strong>Nsangi Primary School — Primary Seven Class</strong>
+        <span>Wakiso District, Uganda &nbsp;|&nbsp; Preparing Pupils for Excellence</span>
+      </div>
+      <div class="footer-year" id="footerYear"></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
